@@ -1,0 +1,7 @@
+services:
+    npm:
+        image: node:24.14.0
+        volumes:
+            - .:/app
+        tty: true
+        working_dir: /app

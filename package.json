@@ -1,0 +1,24 @@
+{
+  "name": "jstats",
+  "version": "0.0.1",
+  "description": "Statistics JS library",
+  "keywords": [
+    "diagrams",
+    "statistics"
+  ],
+  "homepage": "https://github.com/tliebold/jstats#readme",
+  "bugs": {
+    "url": "https://github.com/tliebold/jstats/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tliebold/jstats.git"
+  },
+  "license": "ISC",
+  "author": "Tim Liebold",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
